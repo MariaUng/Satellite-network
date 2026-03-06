@@ -1,0 +1,15 @@
+# executables
+main
+tema2
+
+# compiled objects
+*.o
+
+# debug files
+*.dSYM
+
+# output files
+*.out
+
+# editor settings
+.vscode/
